@@ -1,0 +1,4 @@
+gate: rust-fmt
+task_id: "001"
+status: pass
+findings: []

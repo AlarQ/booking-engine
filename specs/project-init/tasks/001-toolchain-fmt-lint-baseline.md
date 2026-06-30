@@ -1,7 +1,7 @@
 ---
 id: 001
 name: Initialize Cargo binary crate with pinned toolchain, rustfmt, and clippy gates
-status: implemented
+status: done
 max_files: 6
 interaction: afk
 implementer: generalist
@@ -14,6 +14,7 @@ estimated_files:
   - src/main.rs
   - .gitignore
 ground_rules:
+  - languages/rust/_index.md
   - security/deps-and-config.md
   - architecture/general.md
 test_cases:

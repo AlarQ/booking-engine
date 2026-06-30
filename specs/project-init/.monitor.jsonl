@@ -2,3 +2,6 @@
 {"ts":"2026-06-30T17:21:56.000Z","category":"tdd_red","task":"001","feature":"project-init","data":{"behavior":"build/fmt/clippy gates fail with no crate"}}
 {"ts":"2026-06-30T17:23:43.000Z","category":"tdd_green","task":"001","feature":"project-init","data":{"behavior":"build+fmt+clippy green on edition-2024 crate"}}
 {"ts":"2026-06-30T17:24:21.000Z","category":"task_transition","task":"001","feature":"project-init","data":{"from_status":"in-progress","to_status":"implemented","task_file":"specs/project-init/tasks/001-toolchain-fmt-lint-baseline.md"}}
+{"ts":"2026-06-30T17:35:46.000Z","category":"gate_skip","task":"001","feature":"project-init","data":{"gate":"coverage","reason":"tier_small"}}
+{"ts":"2026-06-30T17:36:40.000Z","category":"task_transition","task":"001","feature":"project-init","data":{"from_status":"implemented","to_status":"done","task_file":"specs/project-init/tasks/001-toolchain-fmt-lint-baseline.md"}}
+{"ts":"2026-06-30T17:36:40.000Z","category":"task_transition","task":"002","feature":"project-init","data":{"from_status":"blocked","to_status":"todo","task_file":"specs/project-init/tasks//002-axum-boot-config-tracing-modules.md"}}

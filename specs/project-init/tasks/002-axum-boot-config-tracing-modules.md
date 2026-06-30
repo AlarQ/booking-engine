@@ -1,7 +1,7 @@
 ---
 id: 002
 name: Boot Axum router on configured port with tracing, 3-tier errors, and src/domain|api|db module skeleton
-status: blocked
+status: todo
 max_files: 9
 interaction: afk
 implementer: generalist

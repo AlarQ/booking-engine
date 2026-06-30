@@ -1,0 +1,4 @@
+gate: rust-clippy
+task_id: "001"
+status: pass
+findings: []
