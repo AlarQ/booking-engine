@@ -1,0 +1,12 @@
+[package]
+name = "booking-engine"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+
+# Deny clippy warnings at the crate level so a plain `cargo build`/`cargo check`
+# fails on the same lints the CI gate (`cargo clippy -- -D warnings`) enforces.
+# priority = -1 lets later, more specific lint overrides win over this blanket set.
+[lints.clippy]
+all = { level = "deny", priority = -1 }

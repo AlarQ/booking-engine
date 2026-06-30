@@ -1,0 +1,3 @@
+# Format against the same edition the crate compiles with so `cargo fmt`
+# and the build agree on syntax (e.g. edition-2024 expression precedence).
+edition = "2024"

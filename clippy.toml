@@ -1,0 +1,3 @@
+# Minimum supported Rust version. Clippy uses this to avoid suggesting lints
+# whose fixes require a newer compiler than the pinned toolchain.
+msrv = "1.95.0"

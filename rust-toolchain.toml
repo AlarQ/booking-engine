@@ -1,0 +1,7 @@
+# Pinned toolchain for a reproducible, edition-2024 baseline.
+# The channel determines which Rust edition the crate can target; edition 2024
+# is declared in Cargo.toml and requires Rust >= 1.85. Pin the exact version so
+# every build (local + CI) resolves the same compiler, rustfmt, and clippy.
+[toolchain]
+channel = "1.95.0"
+components = ["rustfmt", "clippy"]

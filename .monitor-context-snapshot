@@ -1,0 +1,1 @@
+{"agents": {"pr_review": ["engineering/code-reviewer"], "validate": ["engineering/code-reviewer"]}, "branch_strategy": "single-branch", "gates": ["rust-clippy", "rust-fmt", "rust-test"]}

@@ -1,0 +1,21 @@
+{
+  "board_url": "https://miro.com/app/board/uXjVKG-mGns=/",
+  "board_title": "Booking service",
+  "extracted_at": "2026-06-30",
+  "note": "Board is a single frame of text notes + entity shapes (no native Miro documents/diagrams/prototypes/tables). 29 raw items consolidated into logical spec docs.",
+  "items": [
+    { "type": "document", "title": "Application Brief", "path": "documents/application-brief.md", "source_widget": "3458764675176658148" },
+    { "type": "document", "title": "Domain Model", "path": "documents/domain-model.md", "source_widgets": ["3458764675980782089","3458764675980782192","3458764675980782265","3458764675980782344","3458764675980782637","3458764675980782748","3458764675980782907","3458764675980916941","3458764675980917053","3458764675983351705","3458764675983529030","3458764675985635722"] },
+    { "type": "document", "title": "Business Rules", "path": "documents/business-rules.md", "source_widget": "3458764676009565666" },
+    { "type": "document", "title": "RBAC Permissions", "path": "documents/rbac-permissions.md", "source_widgets": ["3458764676003691994","3458764676003945108","3458764676003945193","3458764676003945264","3458764676003945340","3458764676003945444","3458764676004137549"] },
+    { "type": "document", "title": "Use Cases", "path": "documents/use-cases.md", "source_widgets": ["3458764676011063900","3458764676011203726","3458764676011656289","3458764676011759309","3458764676011911076"] },
+    { "type": "document", "title": "Glossary", "path": "documents/glossary.md", "source_widget": "3458764676010070577" }
+  ],
+  "images": [],
+  "summary": {
+    "total_items": 6,
+    "by_type": { "document": 6 },
+    "total_images": 0,
+    "raw_widgets_processed": 29
+  }
+}

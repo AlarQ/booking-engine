@@ -1,0 +1,11 @@
+tier: small
+track: technical
+branch_strategy: single-branch
+tags: [rust, scaffolding, axum, sqlx, init]
+gates:
+  - rust-fmt
+  - rust-clippy
+  - rust-test
+agents:
+  validate: [engineering/code-reviewer]
+  pr-review: [engineering/code-reviewer]
